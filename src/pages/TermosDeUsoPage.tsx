@@ -29,7 +29,8 @@ export default function TermosDeUsoPage() {
           name="description"
           content="Leia os Termos de Uso do site da Souriê Odontologia. Direitos, responsabilidades, uso permitido do conteúdo e condições gerais de acesso ao site institucional."
         />
-        <meta name="robots" content="noindex, follow" />
+        <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://sourie.com.br/termos-de-uso" />
         <meta property="og:locale" content="pt_BR" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Souriê Odontologia | Termos de Uso do Site" />

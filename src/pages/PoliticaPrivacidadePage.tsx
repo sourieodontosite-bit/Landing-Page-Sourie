@@ -17,7 +17,8 @@ export default function PoliticaPrivacidadePage() {
           name="description"
           content="Entenda como a Souriê Odontologia coleta, armazena e protege seus dados pessoais em conformidade com a LGPD. Transparência e respeito à sua privacidade."
         />
-        <meta name="robots" content="noindex, follow" />
+        <meta name="robots" content="index, follow" />
+        <link rel="canonical" href="https://sourie.com.br/politica-de-privacidade" />
         <meta property="og:locale" content="pt_BR" />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Souriê Odontologia | Política de Privacidade" />
