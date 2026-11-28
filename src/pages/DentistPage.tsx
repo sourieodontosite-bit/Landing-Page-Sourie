@@ -55,7 +55,7 @@ import aparelhoOrtopedicoEstefaniaImg from '../assets/images/dentistas/estefania
 import victorBento1 from '../assets/images/dentistas/victor/bento-1.webp';
 import victorBento3 from '../assets/images/dentistas/victor/bento-3.webp';
 import victorBento4 from '../assets/images/dentistas/victor/bento-4.webp';
-import victorResultado from '../assets/images/dentistas/victor/caso-resultado.webp';
+import victorRestauracaoEstetica from '../assets/images/ajusts/restauração-estetica.webp';
 
 const teamImages: Record<string, string> = {
   'dr-breno': brenoImg,
@@ -83,7 +83,7 @@ const bentoImagesMap: Record<string, { src: string; pos: string; alt?: string }[
   'dr-victor': [
     { src: victorBento4, pos: 'object-center' },
     { src: victorBento1, pos: 'object-bottom' },
-    { src: victorResultado, pos: 'object-center' },
+    { src: victorRestauracaoEstetica, pos: 'object-center' },
     { src: victorBento3, pos: 'object-center' },
   ],
   'dra-beatriz': [

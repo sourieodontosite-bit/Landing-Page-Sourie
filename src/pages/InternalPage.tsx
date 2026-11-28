@@ -94,19 +94,19 @@ import clinicaGeralHeaderImg from '../assets/images/procedimentos/clinica-geral-
 // Real Clinical Cases & Specialist Procedure Photos
 import invisalignEstefaniaImg from '../assets/images/dentistas/estefania/caso-invisalign.webp';
 import aparelhoOrtopedicoEstefaniaImg from '../assets/images/dentistas/estefania/caso-aparelho-ortopedico.webp';
-import victorResultado from '../assets/images/dentistas/victor/caso-resultado.webp';
+import facetasResinaImg from '../assets/images/ajusts/facetas em resina.webp';
 import coroasAntesDepoisBeatriz from '../assets/images/dentistas/beatriz/caso-coroas-antes-depois.webp';
 import coroaBeatrizImg from '../assets/images/dentistas/beatriz/caso-coroa.webp';
 import resultadosBigodeChines from '../assets/images/dentistas/junia/caso-bigode-chines.webp';
-import casoRestauracaoVictor from '../assets/images/dentistas/victor/caso-restauracao-antes-depois.webp';
+import restauracaoEsteticaImg from '../assets/images/ajusts/restauração-estetica.webp';
 import victorBento4Img from '../assets/images/dentistas/victor/bento-4.webp';
 import casoRestauracaoInfantilTayna from '../assets/images/dentistas/tayna/caso-restauracao-infantil-antes-depois.webp';
 import escovasKidImg from '../assets/images/dentistas/tayna/caso-escovas-kids.webp';
-import brenoAtendimentoEndoImg from '../assets/images/dentistas/breno/atendimento-dr-breno.webp';
+import doutorBrenoAtendendoImg from '../assets/images/ajusts/doutor-breno-atendendo.webp';
 import raioXEndodontiaImg from '../assets/images/dentistas/breno/caso-raio-x-endodontia.webp';
 import casoProteseRemovivelBreno from '../assets/images/dentistas/breno/caso-protese-removivel-antes-depois.webp';
 import casoImplantesAntesDepois from '../assets/images/procedimentos/caso-implantes-antes-depois.webp';
-import scannerItero3dImg from '../assets/images/procedimentos/scanner-itero-3d.webp';
+import radiografiaImg from '../assets/images/ajusts/radiografia.webp';
 
 // Verified Patient Testimonial Avatar
 import testimonialJennifer from '../assets/images/depoimentos/paciente-jennifer.webp';
@@ -288,7 +288,7 @@ const PAGES_CONTENT: Record<string, PageContent> = {
     ],
     threeSteps: [
       { number: '01', title: 'Exame com Scanner 3D', desc: 'Escaneamos sua boca em 3D e mostramos cada detalhe dos dentes no painel com precisão.' },
-      { number: '02', title: 'Limpeza Suave', desc: 'Removemos manchas e tártaro de forma delicada sem agredir o esmalte.' },
+      { number: '02', title: 'Limpeza Completa', desc: 'Removemos manchas e tártaro de forma delicada sem agredir o esmalte.' },
       { number: '03', title: 'Proteção Preventiva', desc: 'Fortalecemos os dentes e orientamos os cuidados ideais no seu dia a dia.' }
     ],
     responsibility: 'Nosso foco é prevenir para que você não precise passar por procedimentos complicados no futuro.',
@@ -307,7 +307,7 @@ const PAGES_CONTENT: Record<string, PageContent> = {
       {
         image: profilaxiaAntesDepoisImg,
         tag: 'Prevenção',
-        title: 'Profilaxia e Limpeza Suave',
+        title: 'Profilaxia e Limpeza Completa',
         subtitle: 'Remoção de tártaro e manchas sem agredir o esmalte',
         description: 'Eliminação completa de placa bacteriana e manchas com tecnologia delicada, deixando as gengivas fortalecidas, hálito puro e dentes protegidos.'
       },
@@ -338,7 +338,7 @@ const PAGES_CONTENT: Record<string, PageContent> = {
         desc: 'Remoção de tártaro e manchas com tecnologia suave e confortável.',
         benefit: 'Gengivas limpas, sem sangramentos e sensação imediata de frescor.',
         icon: faHandSparkles,
-        tag: 'Limpeza Suave',
+        tag: 'Limpeza Completa',
         image: equipeTecnologiaImg
       },
       {
@@ -392,7 +392,7 @@ const PAGES_CONTENT: Record<string, PageContent> = {
     mainImage: esteticaImg,
     clinicalCases: [
       {
-        image: victorResultado,
+        image: facetasResinaImg,
         tag: 'Lentes & Facetas',
         title: 'Facetas em Resina',
         subtitle: 'Brilho, textura e formato em harmonia natural',
@@ -406,12 +406,12 @@ const PAGES_CONTENT: Record<string, PageContent> = {
         description: 'Aplicação estratégica de bioestimuladores e preenchedores para devolver sustentação dérmica e jovialidade sem perder a naturalidade da expressão.'
       },
       {
-        image: casoRestauracaoVictor,
+        image: restauracaoEsteticaImg,
         tag: 'Antes & Depois',
         title: 'Restauração Estética & Reconstrução',
         subtitle: 'Reconstruindo os dentes com resina estética',
         description: 'Reconstrução estética de dentes desgastados e comprometidos com resina composta de alta performance, devolvendo formato anatômico, função mastigatória e harmonia ao sorriso.',
-        imageClassName: 'object-contain p-2.5 sm:p-3'
+        imageClassName: 'object-contain'
       }
     ],
     testimonial: {
@@ -529,7 +529,7 @@ const PAGES_CONTENT: Record<string, PageContent> = {
         description: 'Avaliação minuciosa da anatomia interna radicular para localizar todos os canais e garantir a eliminação completa das bactérias causadoras de dor.'
       },
       {
-        image: brenoAtendimentoEndoImg,
+        image: doutorBrenoAtendendoImg,
         tag: 'Cuidado Humanizado',
         title: 'Cuidado Humanizado com o Dr. Breno',
         subtitle: 'Atendimento acolhedor e no seu ritmo',
@@ -851,9 +851,9 @@ const PAGES_CONTENT: Record<string, PageContent> = {
         description: 'Reabilitação com implantes e coroas cerâmicas sob medida, devolvendo estética impecável e 100% da firmeza mastigatória.'
       },
       {
-        image: scannerItero3dImg,
+        image: radiografiaImg,
         tag: 'Scanner 3D & Tomografia',
-        title: 'Planejamento Ósseo Digital',
+        title: 'Planejamento Digital',
         subtitle: 'Tomografia combinada ao escaneamento 3D',
         description: 'Usamos os dois: você faz a tomografia por fora e, aqui na clínica, combinamos esses dados com o planejamento no scanner 3D. Essa integração digital define a posição milimétrica de cada implante no osso antes da cirurgia, trazendo mais segurança e cicatrização rápida.'
       }
@@ -1315,10 +1315,10 @@ export default function InternalPage() {
               <ScrollReveal key={idx} delay={idx * 0.1}>
                 <div className="group relative bg-white rounded-3xl overflow-hidden border border-black/[0.06] shadow-[0_1px_3px_rgba(0,0,0,0.03),0_6px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_4px_12px_rgba(0,0,0,0.05),0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
                   {/* Photo with Single Subtle Badge */}
-                  <div className={`relative aspect-[4/3] w-full overflow-hidden ${item.imageClassName?.includes('contain') ? 'bg-stone-900' : 'bg-stone-100'}`}>
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-b-2xl sm:rounded-b-3xl bg-stone-100">
                     {item.imageClassName?.includes('contain') && (
                       <div
-                        className="absolute inset-0 bg-cover bg-center blur-md opacity-35 scale-110 pointer-events-none"
+                        className="absolute inset-0 bg-cover bg-center blur-md opacity-40 scale-110 pointer-events-none"
                         style={{ backgroundImage: `url(${item.image})` }}
                       />
                     )}
